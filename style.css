@@ -1,0 +1,61 @@
+* {
+    box-sizing: border-box;
+}
+.card {
+    width: 320px;
+    margin: 40px auto;
+    padding: 24px;
+    border: 1pxsolid #c5d0e3;
+    border-radius: 12px;
+    background-color: white;
+}
+.card img {
+    display: block;
+    max-width: 100%;
+}
+h2 {
+    text-transform: uppercase;
+}
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+.group a {
+    background-color: #dbeafe;
+    color: #1e3a8a;
+    text-decoration: none;
+    border: 1px solid #93c5fd;
+    margin-right: 8px;
+}
+
+/* 1. Default inline */
+.inline-links a {
+    display: inline;
+    /* Vertical padding/margins won't push other elements away properly */
+}
+
+/* 2. Inline-block with padding */
+.inline-block-links a {
+    display: inline-block;
+    padding: 10px 18px;
+    margin-top: 8px;
+}
+
+/* 3. Block */
+.block-links a {
+    display: block;
+    padding: 10px 18px;
+    margin-bottom: 8px;
+    width: 150px; /* Block elements respect width and stack vertically */
+}
+
+/* 4. Hidden element */
+.hidden {
+    display: none;
+}
